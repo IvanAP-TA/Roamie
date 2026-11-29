@@ -998,5 +998,12 @@
     "topic": "map",
     "failed": true,
     "rejected": []
+  },
+  {
+    "date": "2026-11-29T17:10:36.792Z",
+    "kind": "feature",
+    "topic": "points",
+    "failed": true,
+    "rejected": []
   }
 ]
