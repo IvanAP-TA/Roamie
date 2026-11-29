@@ -991,5 +991,12 @@
     "topic": "wheel",
     "failed": true,
     "rejected": []
+  },
+  {
+    "date": "2026-11-29T07:00:10.106Z",
+    "kind": "feature",
+    "topic": "map",
+    "failed": true,
+    "rejected": []
   }
 ]
