@@ -719,10 +719,6 @@
       "telegram": {
         "id": "153"
       },
-      "youtube": {
-        "id": "xnOHTtcJWTs",
-        "url": "https://youtube.com/shorts/xnOHTtcJWTs"
-      },
       "instagram": {
         "id": "17918242344265879",
         "url": "https://www.instagram.com/reel/DfH9o5BAW2t/"
@@ -1227,7 +1223,7 @@
       "saved": 0,
       "shares": 11,
       "interactions": 11,
-      "at": "2026-11-27T16:00:47.835Z"
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1274,7 +1270,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-27T16:00:47.835Z"
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1317,7 +1313,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-27T16:00:47.835Z"
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1361,7 +1357,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-27T16:00:47.835Z"
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1405,7 +1401,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-27T16:00:47.835Z"
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1452,7 +1448,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-27T16:00:47.835Z"
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1499,7 +1495,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-27T16:00:47.835Z"
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1543,7 +1539,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-27T16:00:47.835Z"
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1586,7 +1582,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-27T16:00:47.835Z"
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1624,6 +1620,13 @@
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
       }
+    },
+    "metrics": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-11-30T16:01:01.960Z"
     }
   },
   {
@@ -1659,6 +1662,53 @@
       },
       "tiktok": {
         "id": "v_inbox_file~v2.7712882204447901718",
+        "url": null,
+        "draft": true,
+        "status": "PROCESSING_UPLOAD"
+      }
+    },
+    "metrics": {
+      "reach": 14,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-11-30T16:01:01.960Z"
+    }
+  },
+  {
+    "date": "2026-11-30T16:01:01.960Z",
+    "kind": "video",
+    "format": "story",
+    "lang": "en",
+    "places": [
+      "zakynthos",
+      "lloret",
+      "novalja"
+    ],
+    "scenario": "ghosted",
+    "hook": "We all know this group chat",
+    "caption": "Zakynthos (Laganas), Lloret de Mar and Pag (Novalja): which one would you put to your group?",
+    "copySource": "pool",
+    "music": "music/month-3-sunny-travel-diary.mp3",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "399"
+      },
+      "youtube": {
+        "id": "AJg5mUcjvTg",
+        "url": "https://youtube.com/shorts/AJg5mUcjvTg"
+      },
+      "instagram": {
+        "id": "18118872191330937",
+        "url": "https://www.instagram.com/reel/DgXyV_3Tnoj/"
+      },
+      "facebook": {
+        "id": "1873419910503731",
+        "url": "https://www.facebook.com/reel/1873419910503731"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7713995569550657558",
         "url": null,
         "draft": true,
         "status": "PROCESSING_UPLOAD"
