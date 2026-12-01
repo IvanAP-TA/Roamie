@@ -1714,5 +1714,41 @@
         "status": "PROCESSING_UPLOAD"
       }
     }
+  },
+  {
+    "date": "2026-12-01T16:00:44.139Z",
+    "kind": "carousel",
+    "format": "chat",
+    "lang": "en",
+    "places": [
+      "ksamil",
+      "hanoi",
+      "istanbul"
+    ],
+    "guide": "budget",
+    "scenario": "money",
+    "hook": "Nobody wants to say it’s too expensive",
+    "caption": "Is there one of these in your group too?",
+    "copySource": "pool",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "407"
+      },
+      "instagram": {
+        "id": "18175350475404650",
+        "url": "https://www.instagram.com/p/DgaXHwIFplC/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122122795743506337",
+        "url": "https://www.facebook.com/1360561970475478_122122795743506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7714366424768153622",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    }
   }
 ]
