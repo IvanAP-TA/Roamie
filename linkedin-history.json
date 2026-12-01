@@ -1019,5 +1019,26 @@
     "topic": "checklist",
     "failed": true,
     "rejected": []
+  },
+  {
+    "date": "2026-12-01T07:00:12.434Z",
+    "kind": "insight",
+    "topic": "organiser",
+    "card": "plan",
+    "firstLine": "Not everyone enjoys making decisions for a group. Some people do it anyway.",
+    "text": "Not everyone enjoys making decisions for a group. Some people do it anyway.\n\nThere’s a quiet exhaustion in being the one who remembers dates, checks availability, and sends reminders. It’s not just about the effort, it’s about the weight of keeping everyone aligned, even when others aren’t paying attention. The person who takes this on often does it because they care, but the thank-yous don’t always match the work.\n\nA shared list can lighten the load. When tasks are visible and assigned, the responsibility doesn’t sit with one person. Plans stay in sight, and no one has to guess who’s handling what. It’s a small shift, but it changes how the group moves forward.\n\nWhat’s the hardest part of organising a trip for others?",
+    "x": "The person who organises everything often does it because they care. But no one thanks them enough for the dates, bookings, and reminders they track. A shared to-do list changes that. No more guessing who’s handling what. Just everyone pulling their weight.",
+    "rejected": [
+      "insight: first line too long"
+    ],
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "404"
+      }
+    }
   }
 ]
