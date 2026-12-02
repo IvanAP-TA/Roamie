@@ -1313,7 +1313,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-30T16:01:01.960Z"
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1357,7 +1357,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-30T16:01:01.960Z"
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1401,7 +1401,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-30T16:01:01.960Z"
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1448,7 +1448,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-30T16:01:01.960Z"
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1495,7 +1495,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-30T16:01:01.960Z"
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1539,7 +1539,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-30T16:01:01.960Z"
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1582,7 +1582,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-30T16:01:01.960Z"
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1626,7 +1626,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-30T16:01:01.960Z"
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1672,7 +1672,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-11-30T16:01:01.960Z"
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1713,6 +1713,13 @@
         "draft": true,
         "status": "PROCESSING_UPLOAD"
       }
+    },
+    "metrics": {
+      "reach": 11,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-02T14:32:26.106Z"
     }
   },
   {
@@ -1745,6 +1752,43 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7714366424768153622",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    }
+  },
+  {
+    "date": "2026-12-02T14:32:26.106Z",
+    "kind": "carousel",
+    "format": "chat",
+    "lang": "en",
+    "places": [
+      "barcelona",
+      "berlin",
+      "prague"
+    ],
+    "guide": "nightlife",
+    "scenario": "vibes",
+    "hook": "POV: you’re the one who finally just types ‘spin the wheel’",
+    "caption": "Half the group wants to party, half wants to nap. Everyone proposes, votes with points, and the wheel picks Barcelona. Who’s ready to finally sort this out? Who should you send this to?",
+    "copySource": "ai",
+    "hookStyle": "person",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "417"
+      },
+      "instagram": {
+        "id": "18123223570991791",
+        "url": "https://www.instagram.com/p/Dgcx0iRjeRJ/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122123083797506337",
+        "url": "https://www.facebook.com/1360561970475478_122123083797506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7714714659274082326",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
