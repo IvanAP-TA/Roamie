@@ -1040,5 +1040,25 @@
         "id": "404"
       }
     }
+  },
+  {
+    "date": "2026-12-02T06:09:21.229Z",
+    "kind": "destination",
+    "topic": "osaka",
+    "places": [
+      "osaka"
+    ],
+    "firstLine": "A city built around the idea that eating is an adventure.",
+    "text": "A city built around the idea that eating is an adventure.\n\nOsaka has a rhythm that starts with food and never really stops. The izakayas stay open late, the streets in Dotonbori glow with neon, and the markets overflow with what feels like every kind of dish you’ve never tried. There’s no rush to leave the table, no need to force a conversation when the meal itself is the focus. The motto here is simple: eat until you drop.\n\nIt’s also a place where the trip can bend without breaking. Kyoto and Nara sit just beyond the city limits, close enough that a day spent wandering shrines or temples doesn’t feel like a detour. The budget stays mid-range, the pace stays relaxed, and the group stays together, not because someone’s planning every minute, but because the city makes it easy to linger.\n\nWhat’s the one dish you’d bring everyone to try?",
+    "x": "Osaka’s izakayas glow late, Dotonbori hums with takoyaki and okonomiyaki. No need to rush, just stay at the table. Kyoto and Nara are close enough to visit without the trip feeling planned. Ever picked a place because the food made you want to stay?",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "414"
+      }
+    }
   }
 ]
