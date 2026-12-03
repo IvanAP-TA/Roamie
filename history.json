@@ -762,10 +762,6 @@
       "telegram": {
         "id": "169"
       },
-      "youtube": {
-        "id": "DKJXlqb2AV8",
-        "url": "https://youtube.com/shorts/DKJXlqb2AV8"
-      },
       "instagram": {
         "id": "18014972916005915",
         "url": "https://www.instagram.com/reel/DfPsn-PjiuL/"
@@ -1357,7 +1353,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-02T14:32:26.106Z"
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1401,7 +1397,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-02T14:32:26.106Z"
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1448,7 +1444,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-02T14:32:26.106Z"
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1495,7 +1491,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-02T14:32:26.106Z"
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1539,7 +1535,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-02T14:32:26.106Z"
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1582,7 +1578,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-02T14:32:26.106Z"
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1626,7 +1622,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-02T14:32:26.106Z"
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1672,7 +1668,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-02T14:32:26.106Z"
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1719,7 +1715,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-02T14:32:26.106Z"
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1756,6 +1752,13 @@
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
       }
+    },
+    "metrics": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-03T16:00:48.976Z"
     }
   },
   {
@@ -1789,6 +1792,50 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7714714659274082326",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-03T16:00:48.976Z"
+    }
+  },
+  {
+    "date": "2026-12-03T16:00:48.976Z",
+    "kind": "carousel",
+    "format": "signs",
+    "lang": "en",
+    "places": [
+      "magaluf",
+      "lyon",
+      "bled",
+      "vilnius",
+      "ios"
+    ],
+    "signs": "dates-chaos",
+    "hook": "5 stages of a group trying to pick dates",
+    "caption": "May gets three replies, June gets ignored, and July rolls around with no plan. Ready to stop the back-and-forth and just pick already? Who needs this in their life?",
+    "copySource": "ai",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "427"
+      },
+      "instagram": {
+        "id": "18103969790410065",
+        "url": "https://www.instagram.com/p/DgfgvKcIy4i/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122123347653506337",
+        "url": "https://www.facebook.com/1360561970475478_122123347653506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7715108691682478102",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
