@@ -1060,5 +1060,23 @@
         "id": "414"
       }
     }
+  },
+  {
+    "date": "2026-12-03T07:00:18.533Z",
+    "kind": "feature",
+    "topic": "privacy",
+    "card": "wheel",
+    "firstLine": "A tool should never know more about you than you tell it.",
+    "text": "A tool should never know more about you than you tell it.\n\nWhen you’re planning a trip with friends, the last thing you want is for someone else to be watching. Not because of any concern about what they might do with the information, but because it feels wrong. A shared moment like this shouldn’t carry the weight of being observed. That’s why we built Roamie to only keep what it needs: the names of the people involved, the destinations suggested, the votes cast. Nothing more. No profiles, no tracking, no record of anything beyond what you’ve chosen to share.\n\nThe web has a habit of collecting more than it should. It’s easy to overlook how much of your attention is spent managing privacy settings, how many times you’ve had to explain why you don’t want to be tracked. With Roamie, there’s none of that. The experience stays focused on the trip, not on what the app might learn about you.\n\nWhat’s the last time you used a tool that didn’t feel like it was watching you?",
+    "x": "Planning a trip should stay between you and your friends. Roamie keeps only what you share: names, places, votes. No profiles, no trackers, no extra eyes. The app stays out of the way.",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "424"
+      }
+    }
   }
 ]
