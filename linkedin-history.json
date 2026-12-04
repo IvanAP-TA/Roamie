@@ -1078,5 +1078,25 @@
         "id": "424"
       }
     }
+  },
+  {
+    "date": "2026-12-04T07:00:11.747Z",
+    "kind": "destination",
+    "topic": "rovaniemi",
+    "places": [
+      "rovaniemi"
+    ],
+    "firstLine": "Group trips often need a little more than just a place to go.",
+    "text": "Group trips often need a little more than just a place to go. \n\nRovaniemi offers something that’s hard to find elsewhere: a shared experience where the cold itself becomes part of the adventure. The aurora lights up the sky in ways that feel almost like a collective discovery. Booking excursions together, whether it’s a husky safari or a snowmobile ride, makes the costs feel lighter, and the thrill of chasing the northern lights in a glass cabin adds a quiet excitement to the trip. \n\nIt’s not a destination for those who dislike planning. But if your group enjoys the outdoors, or if someone in it has always wanted to see the aurora, it could be worth the extra effort. \n\nHave you ever chosen a trip because it felt like the only way to make the experience feel special?",
+    "x": "Rovaniemi isn’t just a place. It’s a shared cold, a glass cabin, and the aurora lighting up the sky together. Booking excursions as a group makes the cost and the thrill feel bigger. Where’s the last trip you picked because it needed everyone to be there to work?",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "435"
+      }
+    }
   }
 ]
