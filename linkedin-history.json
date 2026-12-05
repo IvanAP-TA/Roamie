@@ -1098,5 +1098,23 @@
         "id": "435"
       }
     }
+  },
+  {
+    "date": "2026-12-05T07:00:09.344Z",
+    "kind": "lesson",
+    "topic": "facts",
+    "card": "map",
+    "firstLine": "We trusted a tool to pick the words for this post.",
+    "text": "We trusted a tool to pick the words for this post.\n\nIt didn’t go well. The first draft sounded like a corporate brochure, all smooth phrases and empty reassurances. We’d written it ourselves in minutes, but the AI version needed careful editing to sound like us at all. Not because it was wrong, but because it lacked the small, human details that make writing feel real.\n\nWe use AI to help with research and drafting, but we never let it decide what to say. Every line gets a second look, and often a third. The result isn’t perfect, but it’s ours. The alternative, letting a tool shape our voice without oversight, would have felt like a quiet surrender.\n\nHave you ever used AI to help with writing, and if so, how much do you trust it to stay true to your own style?",
+    "x": "We let AI pick the words once. The result was generic, polished, and not us. We prefer the mess of our own drafts, flaws and all, over something that sounds like it wasn’t written by hand.",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "442"
+      }
+    }
   }
 ]
