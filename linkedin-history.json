@@ -1116,5 +1116,28 @@
         "id": "442"
       }
     }
+  },
+  {
+    "date": "2026-12-06T07:00:09.901Z",
+    "kind": "destination",
+    "topic": "barcelona",
+    "places": [
+      "barcelona"
+    ],
+    "firstLine": "Some places turn nights into days.",
+    "text": "Some places turn nights into days. \n\nThe city has a rhythm that starts late. Dinner isn’t until after nine, and the streets only truly come alive when others would be heading home. By then, the nightlife has already begun, with bars and clubs filling up as the evening deepens. Even those who prefer culture over late nights find something to love in the architecture, the history, the quiet corners of the old quarter where the day’s noise fades away. \n\nThe next morning, the pace slows. The beach becomes the gathering point, a place to unwind after the night before. There’s no rush, no need to fill every hour. The city seems designed to let you recover, to enjoy the sun without guilt, to linger over coffee or a book while the world around you takes its time. \n\nIt’s a balance, really. The energy of the night contrasts with the calm of the day, and both are easy to find. You don’t have to choose between them, just let the group decide when to lean into one or the other. Some might prefer the quiet, others the buzz. Either way, there’s room for both. \n\nWhat’s the right pace for your next trip?",
+    "x": "Barcelona’s rhythm keeps you going until dawn, then lets you sleep in by the sea. A city where nightlife and culture meet, and the beach is the perfect recovery spot. No rush, just good vibes.",
+    "rejected": [
+      "destination: paragraphs"
+    ],
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "445"
+      }
+    }
   }
 ]
