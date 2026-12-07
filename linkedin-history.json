@@ -1139,5 +1139,17 @@
         "id": "445"
       }
     }
+  },
+  {
+    "date": "2026-12-07T07:00:09.563Z",
+    "kind": "insight",
+    "topic": "dates-first",
+    "failed": true,
+    "rejected": [
+      "feature: same opening as an earlier post",
+      "feature: paragraphs",
+      "feature: length 122",
+      "feature: paragraphs"
+    ]
   }
 ]
