@@ -935,10 +935,6 @@
       "telegram": {
         "id": "209"
       },
-      "youtube": {
-        "id": "X_mS9YA82Xw",
-        "url": "https://youtube.com/shorts/X_mS9YA82Xw"
-      },
       "instagram": {
         "id": "17954668134324731",
         "url": "https://www.instagram.com/reel/DfZ_R6CCjOP/"
@@ -1444,7 +1440,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1491,7 +1487,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1535,7 +1531,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1578,7 +1574,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1622,7 +1618,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1668,7 +1664,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1715,7 +1711,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1758,7 +1754,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1798,11 +1794,11 @@
       }
     },
     "metrics": {
-      "reach": 1,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1846,7 +1842,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-04T16:00:53.495Z"
+      "at": "2026-12-07T16:01:07.617Z"
     }
   },
   {
@@ -1883,6 +1879,53 @@
       },
       "tiktok": {
         "id": "v_inbox_file~v2.7715479933581625366",
+        "url": null,
+        "draft": true,
+        "status": "PROCESSING_UPLOAD"
+      }
+    },
+    "metrics": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-07T16:01:07.617Z"
+    }
+  },
+  {
+    "date": "2026-12-07T16:01:07.617Z",
+    "kind": "video",
+    "format": "wheel",
+    "lang": "en",
+    "places": [
+      "tbilisi",
+      "bologna",
+      "san-sebastian",
+      "oaxaca"
+    ],
+    "hook": "Weekend with friends: who wins?",
+    "caption": "Tbilisi, Bologna, San Sebastián and Oaxaca: which one would you put to your group?",
+    "copySource": "pool",
+    "music": "music/wheel-2-upbeat-funk.mp3",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "451"
+      },
+      "youtube": {
+        "id": "X6dyicZvTvI",
+        "url": "https://youtube.com/shorts/X6dyicZvTvI"
+      },
+      "instagram": {
+        "id": "18037957544887639",
+        "url": "https://www.instagram.com/reel/Dgpz720K7nd/"
+      },
+      "facebook": {
+        "id": "1143523801998978",
+        "url": "https://www.facebook.com/reel/1143523801998978"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7716592773952456707",
         "url": null,
         "draft": true,
         "status": "PROCESSING_UPLOAD"
