@@ -1174,5 +1174,23 @@
       "insight: paragraphs",
       "feature: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-08T20:52:25.274Z",
+    "kind": "insight",
+    "topic": "options",
+    "card": "wheel",
+    "firstLine": "Group decisions often stall when there’s too much to consider.",
+    "text": "Group decisions often stall when there’s too much to consider. \n\nWhen a trip is on the table, it’s easy to get lost in endless possibilities. The more options there are, the harder it is to land on one. But when the list is focused, the conversation stays clear. What matters isn’t the number of choices, but whether they feel meaningful to everyone. \n\nA few well-chosen suggestions cut through the noise. They give the group something concrete to react to, something to build on. The right starting point can turn hesitation into agreement. \n\nWhat’s the smallest step that makes a group trip feel possible?",
+    "x": "Too many options kill group trips. Three places that everyone actually wants beats a list that never ends. Start with what you know, not what you don’t.",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "464"
+      }
+    }
   }
 ]
