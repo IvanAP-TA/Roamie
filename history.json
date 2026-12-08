@@ -1931,5 +1931,41 @@
         "status": "PROCESSING_UPLOAD"
       }
     }
+  },
+  {
+    "date": "2026-12-08T16:01:04.826Z",
+    "kind": "carousel",
+    "format": "chat",
+    "lang": "en",
+    "places": [
+      "skye",
+      "madeira",
+      "dolomites"
+    ],
+    "guide": "nature",
+    "scenario": "buried",
+    "hook": "The plan got buried in the chat",
+    "caption": "Is there one of these in your group too?",
+    "copySource": "pool",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "457"
+      },
+      "instagram": {
+        "id": "18138734393502322",
+        "url": "https://www.instagram.com/p/DgsYvunl6bY/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122124809307506337",
+        "url": "https://www.facebook.com/1360561970475478_122124809307506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7716964171799316483",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    }
   }
 ]
