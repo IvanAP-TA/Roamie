@@ -1163,5 +1163,16 @@
       "feature: length 83",
       "feature: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-08T07:00:21.387Z",
+    "kind": "feature",
+    "topic": "invite",
+    "failed": true,
+    "rejected": [
+      "insight: same opening as an earlier post",
+      "insight: paragraphs",
+      "feature: paragraphs"
+    ]
   }
 ]
