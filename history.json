@@ -977,10 +977,6 @@
       "telegram": {
         "id": "224"
       },
-      "youtube": {
-        "id": "UoXK986jXbU",
-        "url": "https://youtube.com/shorts/UoXK986jXbU"
-      },
       "instagram": {
         "id": "18134322220831496",
         "url": "https://www.instagram.com/reel/DfhtpaXCvVs/"
@@ -1531,7 +1527,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-07T16:01:07.617Z"
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1574,7 +1570,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-07T16:01:07.617Z"
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1618,7 +1614,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-07T16:01:07.617Z"
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1664,7 +1660,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-07T16:01:07.617Z"
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1711,7 +1707,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-07T16:01:07.617Z"
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1750,11 +1746,11 @@
       }
     },
     "metrics": {
-      "reach": 1,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-07T16:01:07.617Z"
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1798,7 +1794,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-07T16:01:07.617Z"
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1838,11 +1834,11 @@
       }
     },
     "metrics": {
-      "reach": 1,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-07T16:01:07.617Z"
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1889,7 +1885,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-07T16:01:07.617Z"
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1930,6 +1926,13 @@
         "draft": true,
         "status": "PROCESSING_UPLOAD"
       }
+    },
+    "metrics": {
+      "reach": 12,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-09T16:01:07.230Z"
     }
   },
   {
@@ -1962,6 +1965,50 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7716964171799316483",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-09T16:01:07.230Z"
+    }
+  },
+  {
+    "date": "2026-12-09T16:01:07.230Z",
+    "kind": "carousel",
+    "format": "chat",
+    "lang": "en",
+    "places": [
+      "copenhagen",
+      "lisbon",
+      "krakow"
+    ],
+    "guide": "long-weekends",
+    "scenario": "no-one-says-no",
+    "hook": "That one friend who agrees but keeps side-eyeing the group photos after",
+    "caption": "Five people say yes, then the chat gets stuck. Someone finally proposes, everyone votes with points, and the wheel picks Lisbon. Who’s the one who needs this in their group? 🎡",
+    "copySource": "ai",
+    "hookStyle": "person",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "468"
+      },
+      "instagram": {
+        "id": "18026011280950269",
+        "url": "https://www.instagram.com/p/Dgu9jH2F3xX/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122125087437506337",
+        "url": "https://www.facebook.com/1360561970475478_122125087437506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7717335322233178134",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
