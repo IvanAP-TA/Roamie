@@ -1204,5 +1204,17 @@
       "destination: paragraphs",
       "destination: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-09T23:43:03.231Z",
+    "kind": "feature",
+    "topic": "itinerary",
+    "failed": true,
+    "rejected": [
+      "destination: same opening as an earlier post",
+      "destination: paragraphs",
+      "destination: length 1425",
+      "destination: paragraphs"
+    ]
   }
 ]
