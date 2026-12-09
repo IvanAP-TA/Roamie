@@ -1192,5 +1192,17 @@
         "id": "464"
       }
     }
+  },
+  {
+    "date": "2026-12-09T07:00:12.019Z",
+    "kind": "feature",
+    "topic": "languages",
+    "failed": true,
+    "rejected": [
+      "destination: same opening as an earlier post",
+      "destination: paragraphs",
+      "destination: paragraphs",
+      "destination: paragraphs"
+    ]
   }
 ]
