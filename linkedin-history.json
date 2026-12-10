@@ -1216,5 +1216,23 @@
       "destination: length 1425",
       "destination: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-10T07:00:12.809Z",
+    "kind": "feature",
+    "topic": "dates",
+    "card": "plan",
+    "firstLine": "We can’t all go on the same weekend.\" It’s the sentence that stops trips before they start.",
+    "text": "We can’t all go on the same weekend.\" It’s the sentence that stops trips before they start.\n\nWhen a group plans a getaway, the first hurdle is often finding dates that fit everyone. Some people have commitments on weekends, others prefer weekdays, and someone always seems to have a conflicting event. Instead of juggling calendars and sending messages back and forth, Roamie lets each person mark the days they’re free. The app then highlights the overlapping windows where the whole group can go.\n\nIt’s not about forcing a compromise, it’s about revealing the options that already exist. No back-and-forth emails, no last-minute cancellations because someone forgot to check. Just a clear view of when everyone can actually travel together.\n\nWe’ve seen it happen enough times: a group that spent weeks debating dates ends up relieved when they finally see the solution in front of them. No one has to guess or assume. The tool does the heavy lifting of matching availability.\n\nHave you ever planned a trip where the dates were the hardest part to agree on?",
+    "x": "Finding a date that works for everyone shouldn’t take weeks. Roamie shows the free windows where your group can actually go. No guessing, no last-minute drops. Just the dates that fit.",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "476"
+      }
+    }
   }
 ]
