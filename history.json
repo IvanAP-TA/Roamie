@@ -2014,5 +2014,42 @@
         "status": "SEND_TO_USER_INBOX"
       }
     }
+  },
+  {
+    "date": "2026-12-10T16:01:04.832Z",
+    "kind": "carousel",
+    "format": "signs",
+    "lang": "en",
+    "places": [
+      "budapest",
+      "rovaniemi",
+      "wroclaw",
+      "naples",
+      "ljubljana"
+    ],
+    "signs": "loudest-voice",
+    "hook": "5 ways the loudest friend picks the trip for everyone",
+    "caption": "Your group chat is stuck because one person won’t stop talking, everyone’s second-guessing, and no one’s actually committing. What if the trip got picked faster than the last text thread?",
+    "copySource": "ai",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "479"
+      },
+      "instagram": {
+        "id": "17993356506091309",
+        "url": "https://www.instagram.com/p/DgxiU59kTDT/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122125371009506337",
+        "url": "https://www.facebook.com/1360561970475478_122125371009506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7717706344287045654",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    }
   }
 ]
