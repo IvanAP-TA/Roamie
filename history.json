@@ -1614,7 +1614,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-09T16:01:07.230Z"
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -1660,7 +1660,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-09T16:01:07.230Z"
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -1707,7 +1707,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-09T16:01:07.230Z"
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -1750,7 +1750,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-09T16:01:07.230Z"
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -1794,7 +1794,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-09T16:01:07.230Z"
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -1838,7 +1838,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-09T16:01:07.230Z"
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -1885,7 +1885,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-09T16:01:07.230Z"
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -1932,7 +1932,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-09T16:01:07.230Z"
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -1975,7 +1975,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-09T16:01:07.230Z"
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -2013,6 +2013,13 @@
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
       }
+    },
+    "metrics": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-11T16:01:05.782Z"
     }
   },
   {
@@ -2049,6 +2056,53 @@
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-11T16:01:05.782Z"
+    }
+  },
+  {
+    "date": "2026-12-11T16:01:05.782Z",
+    "kind": "video",
+    "format": "story",
+    "lang": "en",
+    "places": [
+      "menorca",
+      "lagos",
+      "hvar"
+    ],
+    "scenario": "no-one-says-no",
+    "hook": "Every group has this chat",
+    "caption": "Menorca, Lagos and Hvar: which one would you put to your group?",
+    "copySource": "pool",
+    "music": "music/month-4-warm-acoustic.mp3",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "490"
+      },
+      "youtube": {
+        "id": "DoqFAog5GiU",
+        "url": "https://youtube.com/shorts/DoqFAog5GiU"
+      },
+      "instagram": {
+        "id": "18097718636188749",
+        "url": "https://www.instagram.com/reel/Dg0HHMgx4yA/"
+      },
+      "facebook": {
+        "id": "2493765868031161",
+        "url": "https://www.facebook.com/reel/2493765868031161"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7718077550890862614",
+        "url": null,
+        "draft": true,
+        "status": "PROCESSING_UPLOAD"
       }
     }
   }
