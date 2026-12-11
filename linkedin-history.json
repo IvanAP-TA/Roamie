@@ -1234,5 +1234,25 @@
         "id": "476"
       }
     }
+  },
+  {
+    "date": "2026-12-11T01:59:54.103Z",
+    "kind": "destination",
+    "topic": "lyon",
+    "places": [
+      "lyon"
+    ],
+    "firstLine": "Food here feels like a language everyone speaks.",
+    "text": "Food here feels like a language everyone speaks. \n\nLyon has a way of making meals into shared moments. The bouchons, small, family-run restaurants, serve dishes like quenchaille or saucisson brioché in spaces that feel more like a kitchen than a dining room. There’s no menu pressure, just the quiet pleasure of watching someone else cook, then passing plates around the table. \n\nThe city also holds its food culture lightly. Les Halles Paul Bocuse isn’t a tourist trap; it’s a place where chefs, locals, and visitors all end up at the same counter for a shared plate of charcuterie or a glass of Beaujolais. The wine itself is part of the rhythm, light enough for daytime, rich enough for lingering over conversation. \n\nIt’s a destination that doesn’t demand attention. You could spend a week in the same square, tasting your way through markets, or you could fill a weekend with just a few key meals. The pace matches the food: unhurried, but never slow. \n\nWhat’s the one dish you’d bring a group back to, over and over?",
+    "x": "Lyon turns food into a reason to meet. A bouchon’s shared plates, a glass of Beaujolais at Les Halles, no need for a full itinerary. Just a table, good company, and the slow pleasure of eating together.",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "487"
+      }
+    }
   }
 ]
