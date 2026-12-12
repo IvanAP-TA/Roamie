@@ -1265,5 +1265,23 @@
       "lesson: first line too long",
       "lesson: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-12T07:00:10.270Z",
+    "kind": "lesson",
+    "topic": "images",
+    "card": "home",
+    "firstLine": "Our guide pages felt slow to load at first.",
+    "text": "Our guide pages felt slow to load at first. \n\nWe spent time trying to optimise the text, the layout, the code. Nothing made much difference. Then we looked at the images. They were the real problem. \n\nEach guide page had a few photos, but they were large files. Even after resizing them, they still weighed too much. So we switched to a newer image format called AVIF. It’s more efficient, so the same photos now take up much less space. \n\nThe page loads almost instantly now. It wasn’t a clever fix, just a simpler one we hadn’t tried yet. \n\nWhat’s the heaviest part of your product that you’ve overlooked?",
+    "x": "We thought the text and code were slowing down our guide pages. Turns out it was the photos, even resized, they were too heavy. Switched to AVIF, and the pages now load in a blink. What’s the one thing in your product you assumed wasn’t the bottleneck?",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "495"
+      }
+    }
   }
 ]
