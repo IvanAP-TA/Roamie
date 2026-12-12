@@ -1254,5 +1254,16 @@
         "id": "487"
       }
     }
+  },
+  {
+    "date": "2026-12-12T01:54:43.974Z",
+    "kind": "insight",
+    "topic": "budget",
+    "failed": true,
+    "rejected": [
+      "lesson: same opening as an earlier post",
+      "lesson: first line too long",
+      "lesson: paragraphs"
+    ]
   }
 ]
