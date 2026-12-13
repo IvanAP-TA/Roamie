@@ -1294,5 +1294,17 @@
       "destination: paragraphs",
       "destination: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-13T07:00:10.251Z",
+    "kind": "insight",
+    "topic": "anchoring",
+    "failed": true,
+    "rejected": [
+      "destination: first line too long",
+      "destination: same opening as an earlier post",
+      "destination: paragraphs",
+      "destination: paragraphs"
+    ]
   }
 ]
