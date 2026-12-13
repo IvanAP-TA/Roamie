@@ -1283,5 +1283,16 @@
         "id": "495"
       }
     }
+  },
+  {
+    "date": "2026-12-13T00:34:01.418Z",
+    "kind": "insight",
+    "topic": "why",
+    "failed": true,
+    "rejected": [
+      "destination: same opening as an earlier post",
+      "destination: paragraphs",
+      "destination: paragraphs"
+    ]
   }
 ]
