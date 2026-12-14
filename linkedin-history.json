@@ -1306,5 +1306,26 @@
       "destination: paragraphs",
       "destination: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-14T00:08:55.351Z",
+    "kind": "feature",
+    "topic": "secret",
+    "card": "places",
+    "firstLine": "Deciding together can get messy when opinions clash.",
+    "text": "Deciding together can get messy when opinions clash. \n\nSome people like to lead, others stay quiet. The quieter ones end up going along with whatever’s suggested first, even if it’s not what they’d prefer. The louder ones might push their favourite, without considering what everyone else wants. \n\nThat’s why we built a way to keep votes private until the very end. When the time comes to reveal them, the group gets to see what everyone actually wanted, no one left out, no one overruled by the first suggestion. \n\nIt’s not about fairness, exactly. It’s about making sure the trip ends up being something the whole group would choose, if they could. \n\nWhat’s the hardest decision your group has struggled with?",
+    "x": "Group trips often get hijacked by the first suggestion or the loudest voice. We hide votes until the end so the trip reflects what everyone actually wants, not just what’s said first. What’s the one thing your group always argues over?",
+    "rejected": [
+      "feature: first line too long"
+    ],
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "500"
+      }
+    }
   }
 ]
