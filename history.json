@@ -1187,10 +1187,6 @@
       "telegram": {
         "id": "268"
       },
-      "youtube": {
-        "id": "LOoB9EkhntE",
-        "url": "https://youtube.com/shorts/LOoB9EkhntE"
-      },
       "instagram": {
         "id": "17983515834004497",
         "url": "https://www.instagram.com/reel/DfsA2HTEfkN/"
@@ -1707,7 +1703,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-11T16:01:05.782Z"
+      "at": "2026-12-14T16:00:48.528Z"
     }
   },
   {
@@ -1750,7 +1746,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-11T16:01:05.782Z"
+      "at": "2026-12-14T16:00:48.528Z"
     }
   },
   {
@@ -1794,7 +1790,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-11T16:01:05.782Z"
+      "at": "2026-12-14T16:00:48.528Z"
     }
   },
   {
@@ -1838,7 +1834,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-11T16:01:05.782Z"
+      "at": "2026-12-14T16:00:48.528Z"
     }
   },
   {
@@ -1885,7 +1881,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-11T16:01:05.782Z"
+      "at": "2026-12-14T16:00:48.528Z"
     }
   },
   {
@@ -1932,7 +1928,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-11T16:01:05.782Z"
+      "at": "2026-12-14T16:00:48.528Z"
     }
   },
   {
@@ -1975,7 +1971,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-11T16:01:05.782Z"
+      "at": "2026-12-14T16:00:48.528Z"
     }
   },
   {
@@ -2015,11 +2011,11 @@
       }
     },
     "metrics": {
-      "reach": 3,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-11T16:01:05.782Z"
+      "at": "2026-12-14T16:00:48.528Z"
     }
   },
   {
@@ -2063,7 +2059,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-11T16:01:05.782Z"
+      "at": "2026-12-14T16:00:48.528Z"
     }
   },
   {
@@ -2100,6 +2096,52 @@
       },
       "tiktok": {
         "id": "v_inbox_file~v2.7718077550890862614",
+        "url": null,
+        "draft": true,
+        "status": "PROCESSING_UPLOAD"
+      }
+    },
+    "metrics": {
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-14T16:00:48.528Z"
+    }
+  },
+  {
+    "date": "2026-12-14T16:00:48.528Z",
+    "kind": "video",
+    "format": "versus",
+    "lang": "en",
+    "places": [
+      "sofia",
+      "picos"
+    ],
+    "pair": "picos+sofia",
+    "hook": "Weekend with friends: Sofia or Picos de Europa?",
+    "caption": "Sofia and Picos de Europa: which one would you pick?",
+    "copySource": "pool",
+    "music": "music/versus-2-vlog-intro.mp3",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "506"
+      },
+      "youtube": {
+        "id": "3qeMjNIPlO4",
+        "url": "https://youtube.com/shorts/3qeMjNIPlO4"
+      },
+      "instagram": {
+        "id": "18043323209848332",
+        "url": "https://www.instagram.com/reel/Dg71bp5T3Ps/"
+      },
+      "facebook": {
+        "id": "4906110902978543",
+        "url": "https://www.facebook.com/reel/4906110902978543"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7719190642370496534",
         "url": null,
         "draft": true,
         "status": "PROCESSING_UPLOAD"
