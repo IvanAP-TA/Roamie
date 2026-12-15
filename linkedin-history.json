@@ -1327,5 +1327,17 @@
         "id": "500"
       }
     }
+  },
+  {
+    "date": "2026-12-15T05:40:49.375Z",
+    "kind": "insight",
+    "topic": "chat",
+    "failed": true,
+    "rejected": [
+      "insight: paragraphs",
+      "insight: same opening as an earlier post",
+      "insight: paragraphs",
+      "insight: length 65"
+    ]
   }
 ]
