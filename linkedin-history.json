@@ -1339,5 +1339,16 @@
       "insight: paragraphs",
       "insight: length 65"
     ]
+  },
+  {
+    "date": "2026-12-15T07:00:10.889Z",
+    "kind": "insight",
+    "topic": "organiser",
+    "failed": true,
+    "rejected": [
+      "insight: paragraphs",
+      "insight: first line too long",
+      "insight: paragraphs"
+    ]
   }
 ]
