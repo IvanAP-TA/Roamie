@@ -1703,7 +1703,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -1746,7 +1746,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -1790,7 +1790,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -1834,7 +1834,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -1881,7 +1881,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -1928,7 +1928,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -1971,7 +1971,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -2015,7 +2015,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -2059,7 +2059,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -2106,7 +2106,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-14T16:00:48.528Z"
+      "at": "2026-12-15T16:00:56.886Z"
     }
   },
   {
@@ -2145,6 +2145,49 @@
         "url": null,
         "draft": true,
         "status": "PROCESSING_UPLOAD"
+      }
+    },
+    "metrics": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-15T16:00:56.886Z"
+    }
+  },
+  {
+    "date": "2026-12-15T16:00:56.886Z",
+    "kind": "carousel",
+    "format": "chat",
+    "lang": "en",
+    "places": [
+      "bucharest",
+      "bratislava",
+      "split"
+    ],
+    "guide": "bachelor",
+    "scenario": "hype",
+    "hook": "Not everyone is equally hyped",
+    "caption": "Is there one of these in your group too?",
+    "copySource": "pool",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "512"
+      },
+      "instagram": {
+        "id": "18024176909962037",
+        "url": "https://www.instagram.com/p/Dg-aTSojTQU/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122126759439506337",
+        "url": "https://www.facebook.com/1360561970475478_122126759439506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7719561767285852182",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
       }
     }
   }
