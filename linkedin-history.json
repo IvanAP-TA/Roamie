@@ -1350,5 +1350,25 @@
       "insight: first line too long",
       "insight: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-16T03:57:16.544Z",
+    "kind": "destination",
+    "topic": "picos",
+    "places": [
+      "picos"
+    ],
+    "firstLine": "A mountain range where the trails feel quieter than the Alps.",
+    "text": "A mountain range where the trails feel quieter than the Alps. \n\nThe Cares Trail is a hike that winds through forests and cliffs, with views that reward patience. It’s the kind of walk where you notice things you’d miss elsewhere: the way light filters through leaves, the sound of water over stones, the occasional glimpse of a village clinging to the hillside. \n\nThen there are the lakes at Covadonga, still and deep, reflecting the sky in a way that makes you pause. The villages nearby serve fabada, a hearty stew that tastes like home, and cider poured straight from the barrel. It’s food and drink that don’t need explanation, just an invitation to sit down and share. \n\nWhat matters most when you plan a trip with friends isn’t just where you go, but how it feels along the way. Some places make that easier than others. \n\nHave you ever chosen a destination because it felt like the right pace, not just the right place?",
+    "x": "The Cares Trail isn’t about speed. It’s a hike where the path unfolds slowly, the views come as surprises, and the villages pause you for fabada and cider. Some trips should feel like this, no rush, just the quiet moments that stick.",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "519"
+      }
+    }
   }
 ]
