@@ -1230,10 +1230,6 @@
       "telegram": {
         "id": "286"
       },
-      "youtube": {
-        "id": "mhjXVk8EEKA",
-        "url": "https://youtube.com/shorts/mhjXVk8EEKA"
-      },
       "instagram": {
         "id": "17922160236461733",
         "url": "https://www.instagram.com/reel/DfzvMlwjmPg/"
@@ -1790,7 +1786,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-15T16:00:56.886Z"
+      "at": "2026-12-16T16:01:05.548Z"
     }
   },
   {
@@ -1834,7 +1830,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-15T16:00:56.886Z"
+      "at": "2026-12-16T16:01:05.548Z"
     }
   },
   {
@@ -1881,7 +1877,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-15T16:00:56.886Z"
+      "at": "2026-12-16T16:01:05.548Z"
     }
   },
   {
@@ -1928,7 +1924,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-15T16:00:56.886Z"
+      "at": "2026-12-16T16:01:05.548Z"
     }
   },
   {
@@ -1971,7 +1967,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-15T16:00:56.886Z"
+      "at": "2026-12-16T16:01:05.548Z"
     }
   },
   {
@@ -2015,7 +2011,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-15T16:00:56.886Z"
+      "at": "2026-12-16T16:01:05.548Z"
     }
   },
   {
@@ -2059,7 +2055,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-15T16:00:56.886Z"
+      "at": "2026-12-16T16:01:05.548Z"
     }
   },
   {
@@ -2106,7 +2102,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-15T16:00:56.886Z"
+      "at": "2026-12-16T16:01:05.548Z"
     }
   },
   {
@@ -2152,7 +2148,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-15T16:00:56.886Z"
+      "at": "2026-12-16T16:01:05.548Z"
     }
   },
   {
@@ -2185,6 +2181,49 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7719561767285852182",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-16T16:01:05.548Z"
+    }
+  },
+  {
+    "date": "2026-12-16T16:01:05.548Z",
+    "kind": "carousel",
+    "format": "chat",
+    "lang": "en",
+    "places": [
+      "tromso",
+      "livigno",
+      "tenerife"
+    ],
+    "guide": "winter",
+    "scenario": "dates",
+    "hook": "Nobody can agree on the dates",
+    "caption": "Is there one of these in your group too?",
+    "copySource": "pool",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "522"
+      },
+      "instagram": {
+        "id": "18109464644357254",
+        "url": "https://www.instagram.com/p/DhA_IeVDncB/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122126987967506337",
+        "url": "https://www.facebook.com/1360561970475478_122126987967506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7719932966335416342",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
