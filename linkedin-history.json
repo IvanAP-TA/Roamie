@@ -1370,5 +1370,26 @@
         "id": "519"
       }
     }
+  },
+  {
+    "date": "2026-12-17T07:00:12.521Z",
+    "kind": "feature",
+    "topic": "wheel",
+    "card": "wheel",
+    "firstLine": "The spin feels like a shared moment.",
+    "text": "The spin feels like a shared moment.\n\nDeciding where to go can drag on for weeks, with messages piling up and enthusiasm fading. You’ve heard all the arguments, seen the maps, but there’s still no clear answer. Then there’s the spin: quick, fair, and something everyone can watch together. No more waiting for replies, no more back-and-forth. Just a turn of the wheel and a destination picked in seconds.\n\nIt works best when the group gathers around a screen, phones out, drinks in hand, so the spin feels like an event, not just a decision. The tension lifts, the conversation shifts, and suddenly the trip feels real again. Even if you don’t win, there’s no hard feelings. The wheel remembers who suggested what, so the next time, you might have a bigger slice.\n\nWhat’s the last trip you planned that felt more like a chore than an adventure?",
+    "x": "Choosing a trip shouldn’t turn into a marathon. The wheel cuts through the noise, everyone votes, every suggestion counts, and a single spin settles it in seconds. Done in time for drinks, not spreadsheets. What’s the last trip that felt more like a task than a shared moment?",
+    "rejected": [
+      "feature: same opening as an earlier post"
+    ],
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "529"
+      }
+    }
   }
 ]
