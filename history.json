@@ -1830,7 +1830,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-16T16:01:05.548Z"
+      "at": "2026-12-17T16:01:08.820Z"
     }
   },
   {
@@ -1877,7 +1877,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-16T16:01:05.548Z"
+      "at": "2026-12-17T16:01:08.820Z"
     }
   },
   {
@@ -1924,7 +1924,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-16T16:01:05.548Z"
+      "at": "2026-12-17T16:01:08.820Z"
     }
   },
   {
@@ -1967,7 +1967,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-16T16:01:05.548Z"
+      "at": "2026-12-17T16:01:08.820Z"
     }
   },
   {
@@ -2011,7 +2011,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-16T16:01:05.548Z"
+      "at": "2026-12-17T16:01:08.820Z"
     }
   },
   {
@@ -2055,7 +2055,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-16T16:01:05.548Z"
+      "at": "2026-12-17T16:01:08.820Z"
     }
   },
   {
@@ -2102,7 +2102,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-16T16:01:05.548Z"
+      "at": "2026-12-17T16:01:08.820Z"
     }
   },
   {
@@ -2148,7 +2148,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-16T16:01:05.548Z"
+      "at": "2026-12-17T16:01:08.820Z"
     }
   },
   {
@@ -2191,7 +2191,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-16T16:01:05.548Z"
+      "at": "2026-12-17T16:01:08.820Z"
     }
   },
   {
@@ -2224,6 +2224,50 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7719932966335416342",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-17T16:01:08.820Z"
+    }
+  },
+  {
+    "date": "2026-12-17T16:01:08.820Z",
+    "kind": "carousel",
+    "format": "signs",
+    "lang": "en",
+    "places": [
+      "lloret",
+      "colmar",
+      "albufeira",
+      "thessaloniki",
+      "tbilisi"
+    ],
+    "signs": "never-leaves-chat",
+    "hook": "5 signs your trip will never leave the group chat",
+    "caption": "Everyone’s in, but no one’s decided. The best idea’s lost in the noise, and the organiser’s drowning in replies. How many slides until you swipe to finally pick a place? 🌍",
+    "copySource": "ai",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "532"
+      },
+      "instagram": {
+        "id": "18354255805251774",
+        "url": "https://www.instagram.com/p/DhDj5L_G3Er/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122127202263506337",
+        "url": "https://www.facebook.com/1360561970475478_122127202263506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7720303908719462402",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
