@@ -1391,5 +1391,28 @@
         "id": "529"
       }
     }
+  },
+  {
+    "date": "2026-12-18T07:00:14.286Z",
+    "kind": "destination",
+    "topic": "novalja",
+    "places": [
+      "novalja"
+    ],
+    "firstLine": "Somewhere the sun stays late into the night.",
+    "text": "Somewhere the sun stays late into the night.\n\nThere’s a beach where the water stays clear and the parties go on until dawn. It’s not somewhere you’d guess from a map, tucked in a corner of a quiet island. The crowds come for the music, the rest for the space to unwind. You can get there by car from most of Europe, and the drive isn’t long.\n\nIt’s not a place for those who want to wake with the sun. But if your group likes the idea of long evenings, warm water, and a mix of energy and calm, it might be worth a closer look.\n\nWhen you’re planning a trip, how do you balance the things everyone wants with the things that might divide you?",
+    "x": "A beach where the sun lingers, the water stays clear, and the music keeps going. Zrće on Pag, open-air clubs, festivals, and quiet spots all in the same stretch of sand. Reachable by car from most of Europe. Good for groups who want both energy and downtime.",
+    "rejected": [
+      "destination: first line too long"
+    ],
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "540"
+      }
+    }
   }
 ]
