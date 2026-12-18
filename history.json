@@ -1877,7 +1877,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-17T16:01:08.820Z"
+      "at": "2026-12-18T16:01:18.205Z"
     }
   },
   {
@@ -1924,7 +1924,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-17T16:01:08.820Z"
+      "at": "2026-12-18T16:01:18.205Z"
     }
   },
   {
@@ -1967,7 +1967,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-17T16:01:08.820Z"
+      "at": "2026-12-18T16:01:18.205Z"
     }
   },
   {
@@ -2011,7 +2011,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-17T16:01:08.820Z"
+      "at": "2026-12-18T16:01:18.205Z"
     }
   },
   {
@@ -2055,7 +2055,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-17T16:01:08.820Z"
+      "at": "2026-12-18T16:01:18.205Z"
     }
   },
   {
@@ -2102,7 +2102,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-17T16:01:08.820Z"
+      "at": "2026-12-18T16:01:18.205Z"
     }
   },
   {
@@ -2148,7 +2148,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-17T16:01:08.820Z"
+      "at": "2026-12-18T16:01:18.205Z"
     }
   },
   {
@@ -2191,7 +2191,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-17T16:01:08.820Z"
+      "at": "2026-12-18T16:01:18.205Z"
     }
   },
   {
@@ -2234,7 +2234,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-17T16:01:08.820Z"
+      "at": "2026-12-18T16:01:18.205Z"
     }
   },
   {
@@ -2268,6 +2268,53 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7720303908719462402",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-18T16:01:18.205Z"
+    }
+  },
+  {
+    "date": "2026-12-18T16:01:18.205Z",
+    "kind": "video",
+    "format": "story",
+    "lang": "en",
+    "places": [
+      "valencia",
+      "copenhagen",
+      "lisbon"
+    ],
+    "scenario": "money",
+    "hook": "Every group has this chat",
+    "caption": "Valencia, Copenhagen and Lisbon: which one would you put to your group?",
+    "copySource": "pool",
+    "music": "music/wheel-4-ukulele.mp3",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "543"
+      },
+      "youtube": {
+        "id": "aQLQ_I2GIt0",
+        "url": "https://youtube.com/shorts/aQLQ_I2GIt0"
+      },
+      "instagram": {
+        "id": "18082753349767625",
+        "url": "https://www.instagram.com/reel/DhGIrvPBaLD/"
+      },
+      "facebook": {
+        "id": "1369602635220071",
+        "url": "https://www.facebook.com/reel/1369602635220071"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7720675175259801622",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
