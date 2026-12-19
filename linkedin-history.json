@@ -1414,5 +1414,23 @@
         "id": "540"
       }
     }
+  },
+  {
+    "date": "2026-12-19T07:00:31.597Z",
+    "kind": "lesson",
+    "topic": "prerender",
+    "card": "home",
+    "firstLine": "Performance is the quietest kind of improvement.",
+    "text": "Performance is the quietest kind of improvement.\n\nWe spent time making our guide pages load faster. It wasn’t about flashy animations or dramatic speed boosts, just removing unnecessary delays. The result was subtle: a page that feels ready the moment someone taps it, not one that lingers while the app catches up.\n\nThe change came from treating the guide pages as finished products the app could take over, rather than something it had to rebuild from scratch. That’s how we cut the load time from almost three seconds to under one on a mid-range phone. It wasn’t hard, but it mattered.\n\nWe still have room to improve. What’s one small delay in your product that feels bigger than it should?",
+    "x": "Guide pages now load in under a second on a mid-range phone. We stopped rebuilding them from scratch and treated them as finished pages the app takes over. That’s how we cut almost three seconds of wait time. Small changes like this make the app feel ready when you open it.",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "547"
+      }
+    }
   }
 ]
