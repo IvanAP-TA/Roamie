@@ -1432,5 +1432,25 @@
         "id": "547"
       }
     }
+  },
+  {
+    "date": "2026-12-20T07:00:17.654Z",
+    "kind": "destination",
+    "topic": "ksamil",
+    "places": [
+      "ksamil"
+    ],
+    "firstLine": "A coast where the water looks like it’s borrowed from a painting.",
+    "text": "A coast where the water looks like it’s borrowed from a painting.\n\nThe beaches here are quiet, the air stays warm even as the day cools, and the islets you can swim to feel like a reward for walking just a little further. There’s an ancient site nearby if you want to step away from the shore, but most groups we’ve seen stay for the slow pace, reading, napping, watching the light shift over the water. It’s the kind of place that makes you realise how little you actually need to be happy.\n\nThe best part might be how easy it is to find a place to stay that won’t break the bank. In June or September, group houses are often still available at prices that let you splurge on a meal or two without guilt. You could spend a week here and still have money left for the ferry back.\n\nHave you ever gone somewhere just because it felt like the right kind of nothing?",
+    "x": "Ksamil’s turquoise waters and islets make it easy to forget the world exists. Group houses in June or September stay cheap enough to leave room for something extra. Where’s the last place you went that felt like a proper pause?",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "550"
+      }
+    }
   }
 ]
