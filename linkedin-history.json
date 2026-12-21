@@ -1463,5 +1463,17 @@
       "feature: paragraphs",
       "insight: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-21T18:13:12.036Z",
+    "kind": "insight",
+    "topic": "deadline",
+    "failed": true,
+    "rejected": [
+      "feature: same opening as an earlier post",
+      "feature: first line too long",
+      "feature: paragraphs",
+      "feature: paragraphs"
+    ]
   }
 ]
