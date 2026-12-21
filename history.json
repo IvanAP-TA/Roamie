@@ -1404,10 +1404,6 @@
       "telegram": {
         "id": "338"
       },
-      "youtube": {
-        "id": "BzCB5btd9iY",
-        "url": "https://youtube.com/shorts/BzCB5btd9iY"
-      },
       "instagram": {
         "id": "18034527611686569",
         "url": "https://www.instagram.com/reel/Df-CjggjRo8/"
@@ -1924,7 +1920,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-18T16:01:18.205Z"
+      "at": "2026-12-21T16:01:10.751Z"
     }
   },
   {
@@ -1967,7 +1963,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-18T16:01:18.205Z"
+      "at": "2026-12-21T16:01:10.751Z"
     }
   },
   {
@@ -2011,7 +2007,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-18T16:01:18.205Z"
+      "at": "2026-12-21T16:01:10.751Z"
     }
   },
   {
@@ -2055,7 +2051,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-18T16:01:18.205Z"
+      "at": "2026-12-21T16:01:10.751Z"
     }
   },
   {
@@ -2102,7 +2098,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-18T16:01:18.205Z"
+      "at": "2026-12-21T16:01:10.751Z"
     }
   },
   {
@@ -2148,7 +2144,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-18T16:01:18.205Z"
+      "at": "2026-12-21T16:01:10.751Z"
     }
   },
   {
@@ -2187,11 +2183,11 @@
       }
     },
     "metrics": {
-      "reach": 1,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-18T16:01:18.205Z"
+      "at": "2026-12-21T16:01:10.751Z"
     }
   },
   {
@@ -2230,11 +2226,11 @@
       }
     },
     "metrics": {
-      "reach": 1,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-18T16:01:18.205Z"
+      "at": "2026-12-21T16:01:10.751Z"
     }
   },
   {
@@ -2278,7 +2274,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-18T16:01:18.205Z"
+      "at": "2026-12-21T16:01:10.751Z"
     }
   },
   {
@@ -2315,6 +2311,54 @@
       },
       "tiktok": {
         "id": "v_inbox_file~v2.7720675175259801622",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 20,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 1,
+      "at": "2026-12-21T16:01:10.751Z"
+    }
+  },
+  {
+    "date": "2026-12-21T16:01:10.751Z",
+    "kind": "video",
+    "format": "story",
+    "lang": "en",
+    "places": [
+      "prague",
+      "ibiza",
+      "amsterdam"
+    ],
+    "scenario": "organiser",
+    "hook": "Who’s the one who always ends up picking the spot?",
+    "caption": "Your group chat gets stuck because someone’s organising everything. Then you try Roamie: everyone proposes Prague, Ibiza or Amsterdam, vote with points, and the wheel decides. Who’s your group’s secret decision-maker?",
+    "copySource": "ai",
+    "hookStyle": "question",
+    "music": "music/wheel-3-pop.mp3",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "556"
+      },
+      "youtube": {
+        "id": "hPK7MEbsCzY",
+        "url": "https://youtube.com/shorts/hPK7MEbsCzY"
+      },
+      "instagram": {
+        "id": "17926057842463588",
+        "url": "https://www.instagram.com/reel/DhN3DINu5FE/"
+      },
+      "facebook": {
+        "id": "1185981207502321",
+        "url": "https://www.facebook.com/reel/1185981207502321"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7721788316076640278",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
