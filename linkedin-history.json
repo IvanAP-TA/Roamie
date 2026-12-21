@@ -1452,5 +1452,16 @@
         "id": "550"
       }
     }
+  },
+  {
+    "date": "2026-12-21T07:00:13.170Z",
+    "kind": "insight",
+    "topic": "dates-first",
+    "failed": true,
+    "rejected": [
+      "feature: paragraphs",
+      "feature: paragraphs",
+      "insight: paragraphs"
+    ]
   }
 ]
