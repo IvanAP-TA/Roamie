@@ -1486,5 +1486,23 @@
       "insight: formatting",
       "insight: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-22T16:09:55.241Z",
+    "kind": "insight",
+    "topic": "options",
+    "card": "wheel",
+    "firstLine": "Choosing a trip often starts with too many ideas.",
+    "text": "Choosing a trip often starts with too many ideas.\n\nThe more options there are, the harder it is to narrow them down. A long list of suggestions can feel overwhelming, and before long, the conversation stalls. What matters isn’t the number of places, but the ones that everyone is genuinely interested in.\n\nWhen the list is short and focused, the discussion stays lively. People can talk through their preferences without getting lost in the noise. It’s easier to see what everyone wants when the choices are clear.\n\nHow do you usually decide on a trip with friends? Do you start with a broad list, or do you narrow it down first?",
+    "x": "Group trips stall when the list is too long. Start with the places everyone actually wants. Fewer options mean clearer choices, less noise. How do you cut through the clutter when picking a trip?",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "569"
+      }
+    }
   }
 ]
