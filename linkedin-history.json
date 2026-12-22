@@ -1475,5 +1475,16 @@
       "feature: paragraphs",
       "feature: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-22T07:00:15.988Z",
+    "kind": "feature",
+    "topic": "map",
+    "failed": true,
+    "rejected": [
+      "insight: paragraphs",
+      "insight: formatting",
+      "insight: paragraphs"
+    ]
   }
 ]
