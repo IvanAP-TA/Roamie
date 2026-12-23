@@ -1447,10 +1447,6 @@
       "telegram": {
         "id": "351"
       },
-      "youtube": {
-        "id": "vzwR3z3LRQw",
-        "url": "https://youtube.com/shorts/vzwR3z3LRQw"
-      },
       "instagram": {
         "id": "18127539341315367",
         "url": "https://www.instagram.com/reel/DgFww46irv1/"
@@ -2402,6 +2398,42 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7722159548823472151",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    }
+  },
+  {
+    "date": "2026-12-23T16:00:55.695Z",
+    "kind": "carousel",
+    "format": "chat",
+    "lang": "en",
+    "places": [
+      "osaka",
+      "oaxaca",
+      "san-sebastian"
+    ],
+    "guide": "food",
+    "scenario": "ghosted",
+    "hook": "Half the group stopped replying",
+    "caption": "Is there one of these in your group too?",
+    "copySource": "pool",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "575"
+      },
+      "instagram": {
+        "id": "18465049645122617",
+        "url": "https://www.instagram.com/p/DhTApmDDIzy/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122128605423506337",
+        "url": "https://www.facebook.com/1360561970475478_122128605423506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7722530419111299094",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
