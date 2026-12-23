@@ -1504,5 +1504,28 @@
         "id": "569"
       }
     }
+  },
+  {
+    "date": "2026-12-23T07:00:16.069Z",
+    "kind": "destination",
+    "topic": "lloret",
+    "places": [
+      "lloret"
+    ],
+    "firstLine": "A place that balances loud and quiet, all in one trip.",
+    "text": "A place that balances loud and quiet, all in one trip.\n\nYou can spend your days stretched out on sand with no one around, then walk five minutes to a club where the music never stops. It’s not far from a city either, so you’re never more than an hour away from another kind of evening. The flights are cheap, the rooms are affordable, and the whole trip doesn’t have to break the bank.\n\nIt’s easy to imagine splitting time between beaches and bars, or mixing in a slow afternoon in a nearby town. The kind of spot where you can relax one day and dance the next, without overcomplicating things.\n\nWhat’s the last trip you took where you did something completely different every day?",
+    "x": "Lloret de Mar lets you stretch out on empty beaches by day, then dance until sunrise five minutes away. Barcelona’s an hour’s trip for another kind of night. Easy to reach, budget-friendly, and packed with variety, no overthinking needed.",
+    "rejected": [
+      "destination: same opening as an earlier post"
+    ],
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "572"
+      }
+    }
   }
 ]
