@@ -2003,7 +2003,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-22T16:01:17.550Z"
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2047,7 +2047,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-22T16:01:17.550Z"
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2094,7 +2094,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-22T16:01:17.550Z"
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2140,7 +2140,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-22T16:01:17.550Z"
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2183,7 +2183,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-22T16:01:17.550Z"
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2226,7 +2226,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-22T16:01:17.550Z"
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2270,7 +2270,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-22T16:01:17.550Z"
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2317,7 +2317,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 1,
-      "at": "2026-12-22T16:01:17.550Z"
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2365,7 +2365,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-22T16:01:17.550Z"
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2402,6 +2402,13 @@
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
       }
+    },
+    "metrics": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-24T16:01:15.104Z"
     }
   },
   {
@@ -2434,6 +2441,50 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7722530419111299094",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-24T16:01:15.104Z"
+    }
+  },
+  {
+    "date": "2026-12-24T16:01:15.104Z",
+    "kind": "carousel",
+    "format": "signs",
+    "lang": "en",
+    "places": [
+      "marrakech",
+      "granada",
+      "budva",
+      "cappadocia",
+      "porto"
+    ],
+    "signs": "quiet-friend",
+    "hook": "5 things the quiet friend in the group chat is thinking",
+    "caption": "‘Anything works’ is code for ‘I’m secretly picky,’ they’ve had a place in mind for months but won’t admit it, and voting feels like a betrayal. How many of these are in your chat? 🤫",
+    "copySource": "ai",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "584"
+      },
+      "instagram": {
+        "id": "18102869243117184",
+        "url": "https://www.instagram.com/p/DhVlfKuICYJ/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122128839735506337",
+        "url": "https://www.facebook.com/1360561970475478_122128839735506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7722901570773518358",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
