@@ -2490,5 +2490,46 @@
         "status": "SEND_TO_USER_INBOX"
       }
     }
+  },
+  {
+    "date": "2026-12-25T16:00:56.779Z",
+    "kind": "video",
+    "format": "wheel",
+    "lang": "en",
+    "places": [
+      "dolomites",
+      "bled",
+      "madeira",
+      "skye"
+    ],
+    "hook": "Too many amazing options, no way to pick",
+    "caption": "The Dolomites call to the hikers, Bled’s lake and church lure the dreamers, Madeira’s levadas tempt the adventurers, and Skye’s cliffs whisper to the wild souls. How do you even choose when every place feels like the perfect escape? 🌄",
+    "copySource": "ai",
+    "hookStyle": "problem",
+    "music": "music/wheel-1-vlog-v2.mp3",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "595"
+      },
+      "youtube": {
+        "id": "bl1uheGsX0Q",
+        "url": "https://youtube.com/shorts/bl1uheGsX0Q"
+      },
+      "instagram": {
+        "id": "17976826938190455",
+        "url": "https://www.instagram.com/reel/DhYKMkZOBjC/"
+      },
+      "facebook": {
+        "id": "2653451358470209",
+        "url": "https://www.facebook.com/reel/2653451358470209"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7723272650612623382",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    }
   }
 ]
