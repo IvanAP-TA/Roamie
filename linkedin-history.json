@@ -1548,5 +1548,25 @@
       "feature: paragraphs",
       "insight: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-25T07:00:14.485Z",
+    "kind": "destination",
+    "topic": "albufeira",
+    "places": [
+      "albufeira"
+    ],
+    "firstLine": "The Strip has its own rhythm. Not everyone’s.",
+    "text": "The Strip has its own rhythm. Not everyone’s. \n\nThere’s a way to visit that balances the energy of the evenings with the quiet of a shared villa pool, or the focus of paddling into caves at dawn. The beaches here are wide enough for groups to spread out, but the cliffs remind you why you came together. \n\nSeafood dinners feel lighter when you’ve spent the morning kayaking into the water, and the nights can stay lively without needing to match anyone’s pace. It’s the kind of place where a mid-range budget stretches further than you’d expect. \n\nWe’ve seen groups split between those who want to stay up late and those who’d rather wake early, without the usual friction. \n\nWhat’s the one thing your group would never compromise on when choosing a trip?",
+    "x": "Albufeira balances cliffs, kayaking into caves, and seafood dinners without forcing a pace. The Strip is there if you want it, the pool if you don’t. Mid-range budget covers it all. Where do you draw the line between plans?",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "592"
+      }
+    }
   }
 ]
