@@ -1579,5 +1579,17 @@
       "lesson: same opening as an earlier post",
       "lesson: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-26T15:16:27.963Z",
+    "kind": "insight",
+    "topic": "chat",
+    "failed": true,
+    "rejected": [
+      "lesson: same opening as an earlier post",
+      "lesson: same opening as an earlier post",
+      "lesson: paragraphs",
+      "lesson: paragraphs"
+    ]
   }
 ]
