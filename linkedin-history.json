@@ -1568,5 +1568,16 @@
         "id": "592"
       }
     }
+  },
+  {
+    "date": "2026-12-26T07:00:14.083Z",
+    "kind": "insight",
+    "topic": "anchoring",
+    "failed": true,
+    "rejected": [
+      "lesson: same opening as an earlier post",
+      "lesson: same opening as an earlier post",
+      "lesson: paragraphs"
+    ]
   }
 ]
