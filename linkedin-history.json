@@ -1603,5 +1603,25 @@
       "destination: paragraphs",
       "destination: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-27T15:39:10.349Z",
+    "kind": "destination",
+    "topic": "bled",
+    "places": [
+      "bled"
+    ],
+    "firstLine": "A lake that feels like a postcard but isn’t one.",
+    "text": "A lake that feels like a postcard but isn’t one. \n\nThe water is so still it mirrors the island church perfectly, while the surrounding hills stay green almost year-round. You can walk the shore, explore the gorge, or just sit by the water with a book. It’s the kind of place that makes you slow down without trying. \n\nIn summer, the river nearby offers white-water rafting or canyoning if you’re looking for something more active. The national park is close too, so you can mix quiet trails with a bit of adventure. \n\nIt’s not a cheap destination, but it doesn’t feel like a splurge either. The kind of trip where you leave with good memories, not a heavy bill. \n\nHave you been somewhere that balances stillness and activity so well?",
+    "x": "Bled’s lake reflects the island church perfectly, while the hills stay green year-round. Walk the shore, explore the gorge, or raft the Soča in summer. Quiet and active in one trip.",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "602"
+      }
+    }
   }
 ]
