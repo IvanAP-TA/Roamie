@@ -1591,5 +1591,17 @@
       "lesson: paragraphs",
       "lesson: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-27T07:00:15.800Z",
+    "kind": "insight",
+    "topic": "organiser",
+    "failed": true,
+    "rejected": [
+      "destination: same opening as an earlier post",
+      "destination: same opening as an earlier post",
+      "destination: paragraphs",
+      "destination: paragraphs"
+    ]
   }
 ]
