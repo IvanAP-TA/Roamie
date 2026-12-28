@@ -1620,10 +1620,6 @@
       "telegram": {
         "id": "387"
       },
-      "youtube": {
-        "id": "cZk0zoNH7RE",
-        "url": "https://youtube.com/shorts/cZk0zoNH7RE"
-      },
       "instagram": {
         "id": "17954287479343159",
         "url": "https://www.instagram.com/reel/DgQD6scOD-7/"
@@ -2094,7 +2090,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-24T16:01:15.104Z"
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2140,7 +2136,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-24T16:01:15.104Z"
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2183,7 +2179,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-24T16:01:15.104Z"
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2226,7 +2222,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-24T16:01:15.104Z"
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2270,7 +2266,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-24T16:01:15.104Z"
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2317,7 +2313,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 1,
-      "at": "2026-12-24T16:01:15.104Z"
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2365,7 +2361,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-24T16:01:15.104Z"
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2404,11 +2400,11 @@
       }
     },
     "metrics": {
-      "reach": 1,
+      "reach": 3,
       "saved": 0,
       "shares": 0,
-      "interactions": 0,
-      "at": "2026-12-24T16:01:15.104Z"
+      "interactions": 1,
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2447,11 +2443,11 @@
       }
     },
     "metrics": {
-      "reach": 1,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-24T16:01:15.104Z"
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2489,6 +2485,13 @@
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
       }
+    },
+    "metrics": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-28T16:01:25.219Z"
     }
   },
   {
@@ -2526,6 +2529,53 @@
       },
       "tiktok": {
         "id": "v_inbox_file~v2.7723272650612623382",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 81,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-28T16:01:25.219Z"
+    }
+  },
+  {
+    "date": "2026-12-28T16:01:25.219Z",
+    "kind": "video",
+    "format": "story",
+    "lang": "en",
+    "places": [
+      "split",
+      "st-julians",
+      "bratislava"
+    ],
+    "scenario": "hype",
+    "hook": "Not everyone is equally hyped",
+    "caption": "Split, Malta (St Julian’s) and Bratislava: which one would you put to your group?",
+    "copySource": "pool",
+    "music": "music/month-1-deep-house-sunset.mp3",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "610"
+      },
+      "youtube": {
+        "id": "5DSmpjTK6oE",
+        "url": "https://youtube.com/shorts/5DSmpjTK6oE"
+      },
+      "instagram": {
+        "id": "18159077632551002",
+        "url": "https://www.instagram.com/reel/Dhf4pZXSwmJ/"
+      },
+      "facebook": {
+        "id": "2018725119103583",
+        "url": "https://www.facebook.com/reel/2018725119103583"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7724386079087937558",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
