@@ -1623,5 +1623,23 @@
         "id": "602"
       }
     }
+  },
+  {
+    "date": "2026-12-28T07:00:29.576Z",
+    "kind": "feature",
+    "topic": "points",
+    "card": "places",
+    "firstLine": "Group chats get clogged with ‘I like this’ and ‘what about that’.",
+    "text": "Group chats get clogged with ‘I like this’ and ‘what about that’.\n\nWhen planning a trip, it’s easy to lose track of what everyone actually wants. A chat full of replies doesn’t show who’s serious or who’s joking. Points do. Each person assigns them to the places they care about, so the group sees what matters most, not just who replied first. No more guessing if that half-hearted ‘maybe’ counts as a yes.\n\nIt also surfaces the quiet voices. Someone who usually gets drowned out in the back-and-forth might drop their points on a place no one else has mentioned. Now it’s there, visible to everyone. No need to repeat yourself or argue over who said what.\n\nWhat’s one place you’d love to go that might not get enough attention in a group chat?",
+    "x": "Group chats turn ‘I like this’ into noise. Points show what people actually want, no guesswork, no drowned-out voices. What’s one place you’d love to go that might slip through the cracks?",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "605"
+      }
+    }
   }
 ]
