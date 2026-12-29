@@ -1641,5 +1641,15 @@
         "id": "605"
       }
     }
+  },
+  {
+    "date": "2026-12-29T07:00:27.644Z",
+    "kind": "insight",
+    "topic": "dates-first",
+    "failed": true,
+    "rejected": [
+      "insight: same opening as an earlier post",
+      "insight: paragraphs"
+    ]
   }
 ]
