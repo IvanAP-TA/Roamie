@@ -2581,5 +2581,41 @@
         "status": "SEND_TO_USER_INBOX"
       }
     }
+  },
+  {
+    "date": "2026-12-29T16:00:58.172Z",
+    "kind": "carousel",
+    "format": "chat",
+    "lang": "en",
+    "places": [
+      "belgrade",
+      "amsterdam",
+      "ibiza"
+    ],
+    "guide": "nightlife",
+    "scenario": "never-decides",
+    "hook": "The group chat never decides",
+    "caption": "Is there one of these in your group too?",
+    "copySource": "pool",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "615"
+      },
+      "instagram": {
+        "id": "18125558224758805",
+        "url": "https://www.instagram.com/p/DhidalRFImH/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122129973645506337",
+        "url": "https://www.facebook.com/1360561970475478_122129973645506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7724756944921282582",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    }
   }
 ]
