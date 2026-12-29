@@ -1651,5 +1651,16 @@
       "insight: same opening as an earlier post",
       "insight: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-29T16:47:25.264Z",
+    "kind": "insight",
+    "topic": "deadline",
+    "failed": true,
+    "rejected": [
+      "insight: same opening as an earlier post",
+      "insight: same opening as an earlier post",
+      "insight: paragraphs"
+    ]
   }
 ]
