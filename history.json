@@ -1663,10 +1663,6 @@
       "telegram": {
         "id": "399"
       },
-      "youtube": {
-        "id": "AJg5mUcjvTg",
-        "url": "https://youtube.com/shorts/AJg5mUcjvTg"
-      },
       "instagram": {
         "id": "18118872191330937",
         "url": "https://www.instagram.com/reel/DgXyV_3Tnoj/"
@@ -2179,7 +2175,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-28T16:01:25.219Z"
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2222,7 +2218,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-28T16:01:25.219Z"
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2266,7 +2262,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-28T16:01:25.219Z"
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2313,7 +2309,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 1,
-      "at": "2026-12-28T16:01:25.219Z"
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2361,7 +2357,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-28T16:01:25.219Z"
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2404,7 +2400,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 1,
-      "at": "2026-12-28T16:01:25.219Z"
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2447,7 +2443,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-28T16:01:25.219Z"
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2491,7 +2487,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-28T16:01:25.219Z"
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2539,7 +2535,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-28T16:01:25.219Z"
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2580,6 +2576,13 @@
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
       }
+    },
+    "metrics": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-30T16:01:12.411Z"
     }
   },
   {
@@ -2612,6 +2615,49 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7724756944921282582",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2026-12-30T16:01:12.411Z"
+    }
+  },
+  {
+    "date": "2026-12-30T16:01:12.411Z",
+    "kind": "carousel",
+    "format": "chat",
+    "lang": "en",
+    "places": [
+      "salento",
+      "hvar",
+      "paros"
+    ],
+    "guide": "summer-sea",
+    "scenario": "loudest",
+    "hook": "The loudest friend always picks",
+    "caption": "Is there one of these in your group too?",
+    "copySource": "pool",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "624"
+      },
+      "instagram": {
+        "id": "17937388551163432",
+        "url": "https://www.instagram.com/p/DhlCREkpAld/"
+      },
+      "facebook": {
+        "id": "1360561970475478_122130243153506337",
+        "url": "https://www.facebook.com/1360561970475478_122130243153506337"
+      },
+      "tiktok": {
+        "id": "p_inbox_url~v2.7725128198597740546",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
