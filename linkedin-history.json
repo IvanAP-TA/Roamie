@@ -1662,5 +1662,17 @@
       "insight: same opening as an earlier post",
       "insight: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-30T07:00:14.028Z",
+    "kind": "insight",
+    "topic": "options",
+    "failed": true,
+    "rejected": [
+      "destination: missing",
+      "destination: same opening as an earlier post",
+      "destination: paragraphs",
+      "destination: paragraphs"
+    ]
   }
 ]
