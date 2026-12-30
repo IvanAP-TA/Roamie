@@ -1674,5 +1674,25 @@
       "destination: paragraphs",
       "destination: paragraphs"
     ]
+  },
+  {
+    "date": "2026-12-30T16:32:25.904Z",
+    "kind": "destination",
+    "topic": "douro",
+    "places": [
+      "douro"
+    ],
+    "firstLine": "A valley where the river and the vineyards feel like they’ve always belonged together.",
+    "text": "A valley where the river and the vineyards feel like they’ve always belonged together.\n\nThe Douro is one of those places that makes you slow down. The terraces climb the hills, the wine flows freely in the quintas, and the cruises along the river feel like they’re moving at the pace of the harvest. In September, the air is thick with the scent of grapes and the quiet hum of work. It’s easy to imagine a group of friends wandering through vineyards, stopping for a glass of wine at a winery, and letting the rhythm of the valley decide what happens next.\n\nIt’s not a place for loud crowds or rushed decisions. The food is simple but rich, the wine is everywhere, and the landscape has a way of making conversations deeper. There’s no need to fill every moment with plans, just let the trip unfold as it should.\n\nHave you ever been somewhere that felt like it was made for a small group, without needing to explain why?",
+    "x": "Douro Valley in September: terraced slopes, slow cruises, and wine so good it feels like a shared secret. No itinerary needed, just time to wander and taste. Where’s a place that fits a group without forcing a plan?",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "631"
+      }
+    }
   }
 ]
