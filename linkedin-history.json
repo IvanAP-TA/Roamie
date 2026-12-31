@@ -1694,5 +1694,16 @@
         "id": "631"
       }
     }
+  },
+  {
+    "date": "2026-12-31T07:00:14.941Z",
+    "kind": "insight",
+    "topic": "budget",
+    "failed": true,
+    "rejected": [
+      "feature: same opening as an earlier post",
+      "feature: paragraphs",
+      "insight: first line too long"
+    ]
   }
 ]
