@@ -1705,5 +1705,16 @@
       "feature: paragraphs",
       "insight: first line too long"
     ]
+  },
+  {
+    "date": "2026-12-31T16:46:36.691Z",
+    "kind": "insight",
+    "topic": "why",
+    "failed": true,
+    "rejected": [
+      "feature: same opening as an earlier post",
+      "feature: paragraphs",
+      "insight: length 1413"
+    ]
   }
 ]
