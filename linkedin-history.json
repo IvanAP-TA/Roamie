@@ -1716,5 +1716,25 @@
       "feature: paragraphs",
       "insight: length 1413"
     ]
+  },
+  {
+    "date": "2027-01-01T07:00:11.487Z",
+    "kind": "destination",
+    "topic": "st-julians",
+    "places": [
+      "st-julians"
+    ],
+    "firstLine": "A few streets hold an island’s entire nightlife. By day, the water is closer than you’d expect.",
+    "text": "A few streets hold an island’s entire nightlife. By day, the water is closer than you’d expect.\n\nSome trips are about the balance between staying up late and sleeping in. Others are about the balance between doing something and doing nothing. This one is both. The streets where people go out at night are just a short walk from quiet coves where you can sit in the sun. You can take a boat to another island, or just stay where you are and let the day pass. There’s no need to plan ahead, English is spoken everywhere, and the weather is almost always kind.\n\nIt’s the kind of place where the group might split up without it feeling awkward. Some could explore the historic capital, others could wander the waterfront, and a few might just lie on a beach. By evening, everyone could meet for a drink where the music starts late and the conversation goes longer.\n\nHave you ever taken a trip where the plan was more about flexibility than a schedule?",
+    "x": "St Julian’s packs nightlife into a few streets. Walk five minutes to coves or boats to Comino. English, sun, and no need to over-plan. Where’s a place that lets a group move together or apart without fuss?",
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "644"
+      }
+    }
   }
 ]
