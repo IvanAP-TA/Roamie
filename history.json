@@ -2262,7 +2262,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-30T16:01:12.411Z"
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2309,7 +2309,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 1,
-      "at": "2026-12-30T16:01:12.411Z"
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2357,7 +2357,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-30T16:01:12.411Z"
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2400,7 +2400,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 1,
-      "at": "2026-12-30T16:01:12.411Z"
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2443,7 +2443,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-30T16:01:12.411Z"
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2487,7 +2487,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-30T16:01:12.411Z"
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2535,7 +2535,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-30T16:01:12.411Z"
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2582,7 +2582,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-30T16:01:12.411Z"
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2625,7 +2625,7 @@
       "saved": 0,
       "shares": 0,
       "interactions": 0,
-      "at": "2026-12-30T16:01:12.411Z"
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2662,6 +2662,13 @@
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
       }
+    },
+    "metrics": {
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 1,
+      "at": "2027-01-01T16:01:07.349Z"
     }
   },
   {
@@ -2695,6 +2702,52 @@
       },
       "tiktok": {
         "id": "p_inbox_url~v2.7725499053799000086",
+        "url": null,
+        "draft": true,
+        "status": "SEND_TO_USER_INBOX"
+      }
+    },
+    "metrics": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "interactions": 0,
+      "at": "2027-01-01T16:01:07.349Z"
+    }
+  },
+  {
+    "date": "2027-01-01T16:01:07.349Z",
+    "kind": "video",
+    "format": "versus",
+    "lang": "en",
+    "places": [
+      "thessaloniki",
+      "barcelona"
+    ],
+    "pair": "barcelona+thessaloniki",
+    "hook": "Only one of Thessaloniki and Barcelona. Which?",
+    "caption": "Thessaloniki and Barcelona: which one would you pick?",
+    "copySource": "pool",
+    "music": "music/versus-1-lofi-vlog-beats.mp3",
+    "published": true,
+    "results": {
+      "telegram": {
+        "id": "647"
+      },
+      "youtube": {
+        "id": "MsCS-4rz_jc",
+        "url": "https://youtube.com/shorts/MsCS-4rz_jc"
+      },
+      "instagram": {
+        "id": "18021703127752192",
+        "url": "https://www.instagram.com/reel/DhqLysUs559/"
+      },
+      "facebook": {
+        "id": "2327032571174975",
+        "url": "https://www.facebook.com/reel/2327032571174975"
+      },
+      "tiktok": {
+        "id": "v_inbox_file~v2.7725870287950415874",
         "url": null,
         "draft": true,
         "status": "SEND_TO_USER_INBOX"
