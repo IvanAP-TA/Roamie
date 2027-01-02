@@ -1736,5 +1736,17 @@
         "id": "644"
       }
     }
+  },
+  {
+    "date": "2027-01-02T07:00:08.145Z",
+    "kind": "insight",
+    "topic": "anchoring",
+    "failed": true,
+    "rejected": [
+      "lesson: formatting",
+      "lesson: formatting",
+      "lesson: paragraphs",
+      "lesson: paragraphs"
+    ]
   }
 ]
