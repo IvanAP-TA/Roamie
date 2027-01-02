@@ -1748,5 +1748,26 @@
       "lesson: paragraphs",
       "lesson: paragraphs"
     ]
+  },
+  {
+    "date": "2027-01-02T15:51:19.257Z",
+    "kind": "lesson",
+    "topic": "phones",
+    "card": "home",
+    "firstLine": "Some things move at different speeds depending on where you’re watching them from.",
+    "text": "Some things move at different speeds depending on where you’re watching them from. \n\nWe used to assume a change that felt instant on a laptop would work fine on phones. But testing on a mid-range device with a slowed processor showed us how wrong that assumption could be. What felt smooth in one context was clunky in another. \n\nNow we measure performance on a simulated mid-range phone before shipping, because what’s obvious in one environment isn’t always obvious elsewhere. It’s a reminder that speed isn’t universal, it’s shaped by the device, the network, the user’s expectations. \n\nHave you caught your own assumptions falling apart when you actually looked at things differently?",
+    "x": "We used to assume speed on a laptop meant speed everywhere. Turns out a change that felt instant on a desktop could feel sluggish on a mid-range phone. Now we test on a slowed processor before shipping. What’s smooth to you might not be to someone else.",
+    "rejected": [
+      "lesson: no closing question"
+    ],
+    "published": true,
+    "results": {
+      "linkedin": {
+        "id": "Accepted"
+      },
+      "telegram": {
+        "id": "652"
+      }
+    }
   }
 ]
